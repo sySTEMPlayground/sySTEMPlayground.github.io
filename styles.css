@@ -689,52 +689,37 @@ body {
 
 .course-nav {
   position: relative;
-  display: inline-flex;
-  align-items: stretch;
+  display: inline-block;
 }
 
-.course-nav .course-nav-link {
-  border-radius: 999px 0 0 999px;
-}
-
-.course-nav-toggle {
-  background: var(--navy);
-  color: white;
-  border: 0;
-  border-left: 1px solid rgba(255, 255, 255, 0.3);
-  border-radius: 0 999px 999px 0;
-  padding: 0 0.7rem 0 0.5rem;
-  cursor: pointer;
-}
-
-.course-nav-toggle::after {
+.course-nav-link::after {
   content: "";
-  display: block;
-  width: 0.45rem;
-  height: 0.45rem;
+  display: inline-block;
+  width: 0.42rem;
+  height: 0.42rem;
+  margin-left: 0.55rem;
+  vertical-align: 0.16em;
   border-right: 2px solid currentColor;
   border-bottom: 2px solid currentColor;
-  transform: translateY(-2px) rotate(45deg);
-}
-
-.course-nav-toggle[aria-expanded="true"]::after {
-  transform: translateY(2px) rotate(225deg);
+  transform: rotate(45deg);
 }
 
 .course-nav-menu {
-  display: block;
+  display: none;
+  top: 100%;
   z-index: 21;
 }
 
-.course-nav-menu[hidden] {
-  display: none;
+.course-nav:hover .course-nav-menu,
+.course-nav:focus-within .course-nav-menu {
+  display: block;
 }
 
-.course-nav-toggle:focus-visible,
 .course-nav-link:focus-visible {
   outline: 2px solid #5485e5;
   outline-offset: 2px;
 }
+
 
 .course-list {
   display: grid;
