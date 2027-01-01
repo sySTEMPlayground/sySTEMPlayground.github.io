@@ -669,6 +669,12 @@ body {
   font-size: clamp(1rem, 2.2vw, 1.2rem);
 }
 
+.course-page-little {
+  margin: -1.2rem auto 2.2rem;
+  text-align: center;
+  font-size: clamp(1.8rem, 4.5vw, 3rem);
+}
+
 .course-image--placeholder {
   display: grid;
   place-items: center;
