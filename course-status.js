@@ -1,6 +1,7 @@
 (() => {
   const today = new Date();
-  const isRunningSeason = today.getMonth() >= 9 && today.getMonth() <= 11;
+  const isRunningSeason = TRUE
+    
 
   if (!isRunningSeason) {
     return;
